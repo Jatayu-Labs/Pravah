@@ -1,0 +1,30 @@
+{
+  "model": "XGBClassifier",
+  "rows_total": 125,
+  "positives": 25,
+  "negatives": 100,
+  "split": "time_aware_75_25",
+  "holdout_rows": 32,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "accuracy": 1.0,
+  "roc_auc": 1.0,
+  "feature_importances": {
+    "rain_24h": 0.346,
+    "forecast_6h": 0.1761,
+    "soil_moisture": 0.1151,
+    "elevation_mean": 0.0809,
+    "rain_72h": 0.075,
+    "forecast_12h": 0.0533,
+    "rain_1h": 0.0411,
+    "rain_6h": 0.0401,
+    "rain_3h": 0.0275,
+    "slope_mean": 0.024,
+    "forecast_24h": 0.0117,
+    "slope_max": 0.0076,
+    "relief": 0.0014,
+    "drainage_density": 0.0
+  },
+  "disclaimer": "Prototype trained on small historical Uttarakhand/Himachal event set; rule layer provides physical bounds."
+}

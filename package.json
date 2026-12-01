@@ -1,0 +1,16 @@
+{
+  "name": "pravah",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:ml": "python -m uvicorn main:app --app-dir apps/ml --host 127.0.0.1 --port 8000",
+    "build:web": "npm run build --workspace=apps/web",
+    "build:api": "npm run build --workspace=apps/api"
+  }
+}
